@@ -63,9 +63,10 @@ Usuário utilizado: `msfadmin`
 Lista de senhas de laboratório:
 
 ```text
-senha-incorreta
-123456
-msfadmin
+Arquivo de senhas utilizado:
+- senha-incorreta
+- 123456
+- msfadmin
 ```
 
 Resultado:
@@ -167,4 +168,4 @@ Projeto desenvolvido como atividade prática de estudos em Segurança da Informa
 
 ## Evidências
 
-As capturas de tela dos testes serão adicionadas à pasta `images/` deste repositório.
+As capturas de tela dos testes serão adicionadas à pasta `evidencias/` deste repositório.
