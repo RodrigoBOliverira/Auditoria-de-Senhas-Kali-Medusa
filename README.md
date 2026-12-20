@@ -107,11 +107,7 @@ Esse comportamento representa um risco de exposição de informações e indica 
 
 Foi acessada a aplicação Damn Vulnerable Web Application (DVWA), hospedada no Metasploitable 2.
 
-Endereço:
-
-```text
-http://192.168.56.101/dvwa
-```
+Endereço: http://192.168.56.101/dvwa
 
 Foi utilizado o módulo Brute Force para estudar o comportamento da autenticação.
 
