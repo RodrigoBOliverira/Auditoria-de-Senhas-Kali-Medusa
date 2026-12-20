@@ -62,12 +62,9 @@ Usuário utilizado: `msfadmin`
 
 Lista de senhas de laboratório:
 
-```text
-Arquivo de senhas utilizado:
 - senha-incorreta
 - 123456
 - msfadmin
-```
 
 Resultado:
 
