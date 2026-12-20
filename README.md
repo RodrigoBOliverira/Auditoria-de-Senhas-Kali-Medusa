@@ -161,4 +161,10 @@ Projeto desenvolvido como atividade prática de estudos em Segurança da Informa
 
 ## Evidências
 
-As capturas de tela dos testes serão adicionadas à pasta `evidencias/` deste repositório.
+As capturas de tela dos testes realizados estão disponíveis na pasta [evidencias](evidencias/).
+
+- 01 - Reconhecimento com Nmap.
+- 02 - Auditoria FTP com Medusa.
+- 03 - Enumeração SMB.
+- 04 - Acesso ao compartilhamento SMB.
+- 05 - Testes no DVWA.
