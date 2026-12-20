@@ -107,7 +107,7 @@ Esse comportamento representa um risco de exposição de informações e indica 
 
 Foi acessada a aplicação Damn Vulnerable Web Application (DVWA), hospedada no Metasploitable 2.
 
-Endereço: http://192.168.56.101/dvwa
+**Endereço:** http://192.168.56.101/dvwa
 
 Foi utilizado o módulo Brute Force para estudar o comportamento da autenticação.
 
@@ -116,14 +116,27 @@ Foram realizadas verificações manuais nos níveis:
 - Low
 - High
 
-Credenciais válidas utilizadas no laboratório:
+**Credenciais válidas utilizadas no laboratório:**
 
 - Usuário: admin
 - Senha: password
 
-Resultado: autenticação bem-sucedida nos dois níveis.
+**Registro da configuração:**
 
-Observação: os testes realizados foram autenticações manuais. Não foi concluído um teste automatizado de força bruta no DVWA.
+| Configuração | Resultado |
+|---|---|
+| Aplicação | DVWA |
+| Servidor | Metasploitable 2 |
+| Endereço IP | 192.168.56.101 |
+| Acesso web | HTTP – porta 80 |
+| Níveis testados | Low e High |
+| Login | Acesso realizado |
+
+**Resultado:** autenticação bem-sucedida nos dois níveis.
+
+**Análise:** os testes demonstram que a alteração do nível de segurança não impede o login legítimo. Entretanto, não permitem avaliar a resistência contra tentativas automatizadas de força bruta.
+
+**Observação:** os testes realizados foram autenticações manuais. Não foi concluído um teste automatizado de força bruta no DVWA.
 
 ## 5. Principais descobertas
 
